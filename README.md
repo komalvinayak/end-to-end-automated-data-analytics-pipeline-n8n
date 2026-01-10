@@ -85,7 +85,12 @@ The automated email report includes:
 * Confirmation that the report was generated automatically using n8n
 
 ---
+![Report Screenshot](Report/img1.png)
+![Report Screenshot](Report/img2.png)
+![Report Screenshot](Report/img3.png)
+![Report Screenshot](Report/img4.png)
 
+---
 ## Tools and Technologies Used
 
 * **n8n** – Workflow automation
@@ -110,18 +115,11 @@ The automated email report includes:
 ## Skills Demonstrated
 
 * End-to-end data analytics pipeline design
-![Report Screenshot](Report/img1.png)
 * Data cleaning and preparation
 * KPI design and calculation
 * Workflow automation using n8n
 * Automated reporting systems
 * Business-focused analytics delivery
-
-![Report Screenshot](Report/img2.png)
-![Report Screenshot](Report/img3.png)
-![Report Screenshot](Report/img4.png)
----
-
 ---
 
 ## How to Run This Project
