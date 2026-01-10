@@ -122,21 +122,6 @@ The automated email report includes:
 ![Report Screenshot](Report/img4.png)
 ---
 
-## Repository Structure
-
-```text
-.
-├── workflows/
-│   └── n8n_sales_analytics_workflow.json
-├── reports/
-│   └── sample_sales_report.html
-├── data/
-│   └── sample_sales_data.csv
-├── screenshots/
-│   └── workflow_and_report_images.png
-├── README.md
-```
-
 ---
 
 ## How to Run This Project
