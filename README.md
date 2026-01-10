@@ -154,6 +154,9 @@ The automated email report includes:
 ## Key Learning
 
 > The real value of analytics lies in **turning data into decisions automatically**, not just creating dashboards.
+> 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue)](https://www.linkedin.com/in/komal-rani-452b4224b/)
+
 
 ---
 
