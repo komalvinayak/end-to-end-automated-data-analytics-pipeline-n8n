@@ -28,7 +28,7 @@ This project demonstrates how the **entire analytics workflow can be automated**
 7. Automated Email Delivery
 
 ---
-![n8n Workflow](Workflows/Sales-Data-Analysis-Workflow-n8n.png)
+![n8n Workflow](workflows/Sales-Data-Analysis-Workflow-n8n.png)
 
 
 ## Workflow Steps Explained
